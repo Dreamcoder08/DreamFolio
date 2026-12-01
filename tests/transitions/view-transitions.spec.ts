@@ -45,7 +45,7 @@ const SHARED_ART_PROJECTS = [
  * kind of page where the `SHARED_ART_PROJECT_IDS` gate in `[id].astro`
  * actually decides something (a project without a cover never renders the
  * gated element at all, so it cannot prove the gate). */
-const UNSHARED_PROJECT = { id: "edge-traz-agro", slug: "edgetraz-agro" };
+const UNSHARED_PROJECT = { id: "senzar", slug: "senzar" };
 
 /** Concatenates the raw text of every stylesheet reachable from the current
  * page — linked sheets by `fetch`ing their `href` (so this sees the exact
