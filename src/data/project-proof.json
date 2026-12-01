@@ -255,7 +255,7 @@
       },
       "decisions": []
     },
-    "edge-traz-agro": {
+    "senzar": {
       "repo": "arkelythex/senzar",
       "repoUrl": "https://github.com/arkelythex/senzar",
       "testFiles": 0,

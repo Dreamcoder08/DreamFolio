@@ -104,19 +104,45 @@
     "coverImage": ""
   },
   {
-    "id": "edge-traz-agro",
-    "title": "EdgeTraz Agro",
-    "summary": "Proyecto de trazabilidad agroindustrial que explora operaciones en el borde y sincronización en entornos con conectividad limitada.",
+    "id": "senzar",
+    "title": "Senzar",
+    "summary": "Prototipo interactivo de trazabilidad agroindustrial para agroexportaciones peruanas: mapa de calor de lotes, cadena de custodia, registro fitosanitario offline, auditoría SENASA/VUCE y monitoreo de cadena de frío.",
     "domain": "agritech",
     "lifecycle": "active",
     "bucket": "primary",
     "path": "",
     "updatedYear": 2026,
     "featured": true,
-    "stack": ["Trazabilidad", "Operación en campo", "Sincronización offline"],
+    "stack": ["React 19", "TypeScript", "Vite", "Trazabilidad agro"],
     "githubUrl": "https://github.com/arkelythex/senzar",
-    "coverImage": "/images/projects/edgetraz-agro-hero.png",
-    "coverImageAlt": "EdgeTraz Agro — traceability dashboard"
+    "coverImage": "/images/projects/senzar-cover.webp",
+    "coverImageAlt": "Senzar: panel de trazabilidad de lotes y cadena de custodia de la campaña 2026",
+    "previewVideo": "/videos/projects/senzar-preview.webm",
+    "showcaseVideo": "/videos/projects/senzar-full.mp4",
+    "videoPoster": "/images/projects/senzar-cover.webp",
+    "videoCaption": "Recorrido del prototipo interactivo con datos sintéticos de demostración (Fundo San José — Campaña 2026): mapa de calor de lotes, auditoría pre-exportación SENASA/VUCE, logística en cadena de frío, reportes y registro fitosanitario offline.",
+    "galleryImages": [
+      {
+        "src": "/images/projects/senzar-smart-entry.webp",
+        "alt": "Smart Entry: asistente fitosanitario en tres pasos diseñado para operación sin conexión",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/senzar-audit.webp",
+        "alt": "Auditoría pre-exportación con nivel de cumplimiento SENASA y vista previa de reporte VUCE",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/senzar-logistics.webp",
+        "alt": "Logística y cadena de frío en ruta desde fundo hasta Puerto Paita",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/senzar-mobile.webp",
+        "alt": "Vista móvil de Senzar con la cadena de custodia del lote seleccionado",
+        "aspect": "mobile"
+      }
+    ]
   },
   {
     "id": "cominorsa-web",

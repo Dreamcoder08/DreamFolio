@@ -62,6 +62,7 @@ export default defineConfig({
   // prefix the base onto a redirect destination, so it is joined here.
   redirects: {
     "/projects/drenyra-fiscal-command-center": `${base.replace(/\/$/, "")}/projects/drenyra-gpui/`,
+    "/projects/edgetraz-agro": `${base.replace(/\/$/, "")}/projects/senzar/`,
   },
   build: {
     inlineStylesheets: "auto",

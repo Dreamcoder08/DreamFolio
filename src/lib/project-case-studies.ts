@@ -108,27 +108,30 @@ const projectCaseStudies: Record<string, ProjectCaseStudy> = {
       "Alerta temprana de riesgo socioambiental con evidencia y trazabilidad.",
     highlightRank: 6,
   },
-  "edge-traz-agro": {
-    eyebrow: "Trazabilidad en campo",
+  senzar: {
+    eyebrow: "Agrotecnología · Prototipo",
     challenge:
-      "Mantener integridad de datos y trazabilidad donde la conectividad es limitada y los dispositivos operan de forma autónoma.",
+      "Las agroexportaciones peruanas (más de US$ 15,000 millones en 2025) enfrentan exigencias convergentes de trazabilidad: polígonos GPS y debida diligencia bajo EUDR (desde diciembre 2026), registros CTE/KDE hacia FSMA 204 (2028) y auditorías SENASA/VUCE en zonas rurales con conectividad intermitente.",
     approach:
-      "Diseño herramientas de trazabilidad para operaciones en campo, con criterios explícitos de integridad y captura confiable en sitio.",
+      "Prototipo interactivo en React 19, TypeScript y Vite 6 con datos sintéticos para validar seis flujos operativos de campo a puerto (mapa de calor de lotes, registro fitosanitario offline, auditoría SENASA/VUCE, logística en frío, reportes y configuración), separado con transparencia de la arquitectura objetivo offline-first en Rust documentada en docs/.",
     outcome:
-      "Un enfoque de trazabilidad para operaciones remotas que mantiene los datos confiables con conectividad limitada.",
+      "Superficie operativa verificable para probar la experiencia de trazabilidad antes de implementar el gateway de borde y el ledger de sincronización.",
     evidence: [
-      "Captura de datos en campo con criterios explícitos de integridad.",
-      "Operación pensada para entornos de baja conectividad.",
-      "Menor dependencia de conectividad constante.",
+      "Seis pantallas interactivas sobre datos sintéticos de la campaña 2026 (sin datos reales de clientes).",
+      "Flujo Smart Entry de tres pasos orientado a captura fitosanitaria sin conexión.",
+      "Documentación de arquitectura objetivo y matriz de casos de borde alineada con SENASA, EUDR y FSMA 204.",
     ],
     signals: [
-      "Operación en campo",
-      "Conectividad limitada",
-      "Integridad de datos",
+      "Trazabilidad agro",
+      "Prototipo React 19",
+      "SENASA · EUDR · FSMA 204",
     ],
-    metrics: [],
+    metrics: [
+      { label: "Flujos operativos", value: "6" },
+      { label: "Estado actual", value: "Prototipo" },
+    ],
     cardImpact:
-      "Trazabilidad para operaciones distribuidas con integridad de datos en campo.",
+      "Trazabilidad agroindustrial de campo a puerto para exportaciones peruanas.",
     highlightRank: 2,
   },
   "dreamcoder-workbench": {
