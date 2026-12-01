@@ -16,7 +16,7 @@ Branch: `feat/senzar-showcase` (`dreamcoder08/dreamfolio`) · Companion branch: 
 - [x] T1 | S2, S3 | inline | commit: 05a2353 (PR arkelythex/senzar#2) — Update `arkelythex/senzar` in scratch clone (fix `index.html`, rebrand UI to `Senzar` / `Campaña 2026`, rewrite `README.md` honestly with 2025–2026 verified context), verify build/typecheck, push branch and open PR.
 - [x] T2 | S4 | inline | commit: fe2c2d0 (media) — Run updated `senzar` locally, capture clean screenshots (cover + gallery) and walkthrough video, encode `.webp`, `.webm` preview loop, and `.mp4` full video into DreamFolio `public/`.
 - [x] T3 | S1, S5 | inline | commit: fe2c2d0 — Update DreamFolio curated entry (`edge-traz-agro` → `senzar`), case study, proof, redirect, view-transitions/tests, and add unit + E2E showcase tests.
-- [x] T4 | S6 | inline | commit: fe2c2d0 — Run full DreamFolio verification suite, commit work units, push branch and open PR.
+- [x] T4 | S6 | inline | commit: ce9cebf (merge #143) — Run full DreamFolio verification suite, commit work units, push branch, open/merge PR, and confirm live Pages deploy.
 
 ## Log
 
@@ -25,3 +25,4 @@ Branch: `feat/senzar-showcase` (`dreamcoder08/dreamfolio`) · Companion branch: 
 - L3 (2026-12-01): Opened `arkelythex/senzar` PR #2 (`05a2353`, branch `feat/rebrand-senzar-2026`) fixing `index.html`, rebranding UI to `Senzar` / `Campaña 2026`, removing `picsum.photos` avatar, and rewriting `README.md` honestly (`bun install --frozen-lockfile`, `tsc --noEmit`, `vite build` green).
 - L4 (2026-12-01): Captured 5 `.webp` views (`senzar-cover`, `senzar-smart-entry`, `senzar-audit`, `senzar-logistics`, `senzar-mobile`), `senzar-full.mp4` (698 KB, 1280x720 H.264), and `senzar-preview.webm` (230 KB, 960x540 VP9) from the local build of `Senzar`; visually verified crisp rendering and `Senzar — Campaña 2026` branding.
 - L5 (2026-12-01): Verification on `feat/senzar-showcase` (`fe2c2d0`): Prettier clean on all changed files, `test:unit` 250/250 passed, `astro build` + `astro sync` + `tsc --noEmit` + `check:size` (300 files within budget) green, `gitleaks` 0 leaks, full Playwright E2E 165/165 passed (including `/projects/senzar/` and `/projects/edgetraz-agro/` redirect). Ready for PR merge and deploy.
+- L6 (2026-12-01): CI green on both PRs (`arkelythex/senzar#2` CI + GGA AI Review; `Dreamcoder08/DreamFolio#143` CI + Lighthouse). Both merged (`ce9cebf` on DreamFolio `main`); Pages deploy run `46720548106` succeeded. Verified live `https://dreamcoder08.github.io/DreamFolio/projects/senzar/` (200, cover + full video + preview loop + GitHub link) and redirect `https://dreamcoder08.github.io/DreamFolio/projects/edgetraz-agro/` → `/DreamFolio/projects/senzar/` (200). Feature closed.
