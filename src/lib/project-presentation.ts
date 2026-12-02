@@ -24,6 +24,7 @@ export const SHARED_ART_PROJECT_IDS: ReadonlySet<string> = new Set([
   "dreamcoder-dsh",
   "pseint-web",
   "sipges",
+  "chira-os",
 ]);
 
 const DOMAIN_LABELS: Record<string, string> = {

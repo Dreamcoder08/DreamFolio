@@ -267,6 +267,18 @@
       },
       "decisions": []
     },
+    "chira-os": {
+      "repo": "Dreamcoder08/chira-os",
+      "repoUrl": "https://github.com/Dreamcoder08/chira-os",
+      "testFiles": 21,
+      "ci": {
+        "status": "failing",
+        "workflow": "CI",
+        "url": "https://github.com/Dreamcoder08/chira-os/actions/runs/45108792492",
+        "date": "2026-11-23"
+      },
+      "decisions": []
+    },
     "dreamcoder-workbench": {
       "repo": "Dreamcoder08/Dreamcoder-Workbench",
       "repoUrl": "https://github.com/Dreamcoder08/Dreamcoder-Workbench",

@@ -107,6 +107,9 @@
   .vt-art-sipges {
     view-transition-name: project-art-sipges;
   }
+  .vt-art-chira-os {
+    view-transition-name: project-art-chira-os;
+  }
   ::view-transition-group(project-art-drenyra),
   ::view-transition-group(project-art-dreamcoder-workbench),
   ::view-transition-group(project-art-digital-public-peru),
@@ -116,7 +119,8 @@
   ::view-transition-group(project-art-pactyra),
   ::view-transition-group(project-art-dreamcoder-dsh),
   ::view-transition-group(project-art-pseint-web),
-  ::view-transition-group(project-art-sipges) {
+  ::view-transition-group(project-art-sipges),
+  ::view-transition-group(project-art-chira-os) {
     animation-duration: var(--motion-transition);
     animation-timing-function: var(--motion-ease);
   }

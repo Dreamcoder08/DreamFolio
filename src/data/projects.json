@@ -145,6 +145,47 @@
     ]
   },
   {
+    "id": "chira-os",
+    "title": "CHIRA OS",
+    "summary": "CHIRA OS · Guardian: plataforma offline-first de inspecciones agrícolas para el Valle del Chira (Piura), con arquitectura hexagonal verificada, PostGIS con RLS forzado, cartografía local MapLibre sin servidores externos y revisión humana sin diagnóstico automático.",
+    "domain": "agritech",
+    "lifecycle": "active",
+    "bucket": "primary",
+    "path": "",
+    "updatedYear": 2026,
+    "featured": true,
+    "stack": ["React 19", "Fastify", "PostGIS", "MapLibre", "Dexie"],
+    "githubUrl": "https://github.com/Dreamcoder08/chira-os",
+    "coverImage": "/images/projects/chira-os-cover.webp",
+    "coverImageAlt": "CHIRA OS Guardian: vista de parcelas de demostración sintética en el Valle del Chira con estado offline",
+    "previewVideo": "/videos/projects/chira-os-preview.webm",
+    "showcaseVideo": "/videos/projects/chira-os-full.mp4",
+    "videoPoster": "/images/projects/chira-os-cover.webp",
+    "videoCaption": "Recorrido con datos sintéticos de demostración (Valle del Chira): parcelas del equipo, cartografía local MapLibre (grilla de 1 km sin tiles externos), cola de revisión del coordinador y registro de visita offline con muestreo de incidencia.",
+    "galleryImages": [
+      {
+        "src": "/images/projects/chira-os-mapa.webp",
+        "alt": "Cartografía local MapLibre GL con grilla de 1 km y ubicación de parcelas sintéticas sin dependencia de tiles externos",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/chira-os-inspecciones.webp",
+        "alt": "Cola de revisión de campo con conteo de incidencias y validación humana del coordinador",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/chira-os-nueva-inspeccion.webp",
+        "alt": "Formulario offline de nueva visita con protocolo de bioseguridad, cálculo de incidencia y aviso sin diagnóstico automático",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/chira-os-mobile.webp",
+        "alt": "Vista móvil de CHIRA OS Guardian con barra inferior de navegación para trabajo en campo",
+        "aspect": "mobile"
+      }
+    ]
+  },
+  {
     "id": "cominorsa-web",
     "title": "COMINORSA — Sitio web",
     "summary": "Sitio web de COMINORSA, consultora minera y ambiental de Piura: seis servicios de formalización, gestión ambiental e ingeniería, una ruta de formalización en seis pasos y consultas que llegan directo por WhatsApp.",
