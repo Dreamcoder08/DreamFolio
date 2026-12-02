@@ -188,16 +188,43 @@
   {
     "id": "dreamcoder-workbench",
     "title": "Dreamcoder Workbench",
-    "summary": "Configuración de mi entorno Arch Linux: terminal, temas y herramientas para mi flujo de desarrollo.",
+    "summary": "Entorno de ingeniería terminal-first para Arch Linux sobre Gentleman.Dots y ML4W: motor de temas por tokens (45+ renderizadores con compuertas WCAG 2.2 + APCA), 22 paquetes GNU Stow, Control Center CLI/TUI con 13 contratos JSON y 120 archivos de prueba.",
     "domain": "developer-experience",
     "lifecycle": "active",
     "bucket": "primary",
     "path": "",
     "updatedYear": 2026,
     "featured": true,
-    "stack": ["Arch Linux", "Shell", "Lua"],
+    "stack": ["Arch Linux", "Python", "Shell / BATS", "Lua", "Go"],
     "githubUrl": "https://github.com/Dreamcoder08/Dreamcoder-Workbench",
-    "coverImageAlt": "Dreamcoder Workbench — custom terminal environment"
+    "coverImage": "/images/projects/dreamcoder-workbench-cover.webp",
+    "coverImageAlt": "Dreamcoder Workbench en modo oscuro OLED con Herdr, Gentle Shell y espacio de trabajo de agentes",
+    "previewVideo": "/videos/projects/dreamcoder-workbench-preview.webm",
+    "showcaseVideo": "/videos/projects/dreamcoder-workbench-full.mp4",
+    "videoPoster": "/images/projects/dreamcoder-workbench-cover.webp",
+    "videoCaption": "Recorrido por Dreamcoder Workbench: cockpit real en Herdr + Gentle Shell (OLED), sistema de diseño por tokens (Dark/Light/Dusk con WCAG 2.2 + APCA), Control Center CLI/TUI, 45+ renderizadores y compuertas de CI.",
+    "galleryImages": [
+      {
+        "src": "/images/projects/dreamcoder-workbench-tokens.webp",
+        "alt": "Sistema de diseño por tokens en Dark OLED, Light Cocoa y Dusk con validación WCAG 2.2 y APCA",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/dreamcoder-workbench-control.webp",
+        "alt": "Control Center CLI y TUI con 24 subcomandos, 13 contratos JSON versionados y modelo de seguridad dry-run",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/dreamcoder-workbench-pipeline.webp",
+        "alt": "Pipeline de 45+ renderizadores y 22 paquetes GNU Stow para terminales, Hyprland y agentes de código",
+        "aspect": "wide"
+      },
+      {
+        "src": "/images/projects/dreamcoder-workbench-mobile.webp",
+        "alt": "Perfil móvil mobile-termux.json con Control Center y tokens en Termux",
+        "aspect": "mobile"
+      }
+    ]
   },
   {
     "id": "cleansweep",

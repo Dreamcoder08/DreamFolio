@@ -135,26 +135,31 @@ const projectCaseStudies: Record<string, ProjectCaseStudy> = {
     highlightRank: 2,
   },
   "dreamcoder-workbench": {
-    eyebrow: "Entorno de desarrollo",
+    eyebrow: "Entorno de ingeniería · Arch Linux",
     challenge:
-      "Un entorno de trabajo Linux reproducible que equilibra presentación visual y eficiencia operativa.",
+      "Mantener un entorno Linux terminal-first reproducible entre terminales, editor, escritorio Hyprland y agentes de IA sin duplicar paletas, sin romper upstreams (Gentleman.Dots y ML4W) y sin mutaciones riesgosas.",
     approach:
-      "Mantengo una configuración versionada donde temas, terminal y herramientas comparten un mismo criterio.",
+      "Un único tokens.json alimenta el motor Python/Jinja2 (dreamcoder-theme) hacia 45+ renderizadores con compuertas bloqueantes de contraste WCAG 2.2 y APCA, empaquetado en 22 overlays de GNU Stow, un Control Center CLI/TUI (24 subcomandos, 13 contratos JSON, dry-run y backups) y un instalador TUI en Go Bubbletea.",
     outcome:
-      "Un entorno de desarrollo reproducible, rápido de preparar y enfocado en claridad y baja fricción.",
+      "Un entorno de desarrollo verificable con CI bloqueante en Python 3.11–3.14, 120 archivos de prueba (pytest ≥80%, mypy --strict, ruff, shellcheck y BATS) y 5 ADRs versionados.",
     evidence: [
-      "Configuración del entorno bajo control de versiones.",
-      "Tematización consistente entre terminal, editor y shell.",
-      "Herramientas organizadas alrededor de un solo flujo de trabajo.",
+      "Contraste validado en CI: Dark OLED 16.83:1 y Light Cocoa 16.30:1 bajo WCAG 2.2 + pisos bloqueantes APCA.",
+      "45+ renderizadores (Ghostty, Kitty, Neovim, Herdr, Tmux, Hyprland Lua 0.55+, Pi, Gentle Shell, Claude Code, Codex) y 22 paquetes GNU Stow.",
+      "Modelo de seguridad en 4 pasos (inspect, dry-run JSON, manifest backup v1, revisión manual de conflictos) respaldado por 120 archivos de prueba y 5 ADRs.",
     ],
     signals: [
-      "Entorno de desarrollo",
-      "Configuración reproducible",
-      "Herramientas de terminal",
+      "WCAG 2.2 + APCA en CI",
+      "45+ renderizadores",
+      "13 contratos JSON · TUI",
     ],
-    metrics: [],
+    metrics: [
+      { label: "Renderizadores", value: "45+" },
+      { label: "Paquetes Stow", value: "22" },
+      { label: "Archivos de prueba", value: "120" },
+      { label: "ADRs", value: "5" },
+    ],
     cardImpact:
-      "Entorno de trabajo Linux reproducible con configuración unificada.",
+      "Motor de temas por tokens, 22 paquetes Stow y Control Center verificado en CI.",
     highlightRank: 4,
   },
 };
