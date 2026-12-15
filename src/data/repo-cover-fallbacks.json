@@ -41,12 +41,6 @@
     "height": 540,
     "alt": "DreamCoder OMP controlled development harness architecture and /dc-status terminal checks"
   },
-  "Dreamcoder08/cominorsa-crm": {
-    "src": "/images/repos/custom/dreamcoder08-cominorsa-crm.webp",
-    "width": 960,
-    "height": 540,
-    "alt": "cominorsa-crm read-only CLI and MCP stdio architecture for bounded Twenty CRM tools"
-  },
   "Dreamcoder08/bcrp-data-sdk": {
     "src": "/images/repos/custom/dreamcoder08-bcrp-data-sdk.webp",
     "width": 960,

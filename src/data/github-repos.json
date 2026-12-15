@@ -317,21 +317,6 @@
     },
     {
       "owner": "Dreamcoder08",
-      "name": "cominorsa-crm",
-      "url": "https://github.com/Dreamcoder08/cominorsa-crm",
-      "description": "COMINORSA AI-first CRM agent tools and Twenty operations",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-10-12T00:17:10Z",
-      "cover": {
-        "src": "/images/repos/custom/dreamcoder08-cominorsa-crm.webp",
-        "width": 960,
-        "height": 540,
-        "alt": "cominorsa-crm read-only CLI and MCP stdio architecture for bounded Twenty CRM tools"
-      }
-    },
-    {
-      "owner": "Dreamcoder08",
       "name": "bcrp-data-sdk",
       "url": "https://github.com/Dreamcoder08/bcrp-data-sdk",
       "description": "Unofficial BCRPData TypeScript SDK generated with Voxgig sdkgen; mini task 1",
