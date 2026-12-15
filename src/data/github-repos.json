@@ -7,12 +7,12 @@
       "description": "Gentle-AI engineering operating layer as a DeepSeek Harness out-of-tree bundle: persona, risk-based workflows, role presets, evidence receipts, Engram memory",
       "language": "TypeScript",
       "stars": 1,
-      "pushedAt": "2026-11-23T03:55:01Z",
+      "pushedAt": "2026-12-15T20:34:00Z",
       "cover": {
         "src": "/images/repos/dreamcoder08-dreamcoder-dsh.webp",
         "width": 960,
         "height": 540,
-        "alt": "image"
+        "alt": "DeepSeek Harness running the Dreamcoder DSH engineering profile"
       }
     },
     {

@@ -298,14 +298,14 @@
   {
     "id": "dreamcoder-dsh",
     "title": "Dreamcoder DSH",
-    "summary": "Capa de operación de ingeniería Gentle-AI empaquetada como DeepSeek Harness: personas, flujos basados en riesgo, presets de roles y memoria persistente.",
+    "summary": "Capa de operación de ingeniería Gentle-AI para DeepSeek Harness: protocolo ODD en 7 pasos, 6 presets con restricción de herramientas, 6 comandos /dream-*, recibos de evidencia y memoria Engram.",
     "domain": "developer-tools",
     "lifecycle": "active",
     "bucket": "primary",
     "path": "",
     "updatedYear": 2026,
     "featured": false,
-    "stack": ["TypeScript", "AI Agents", "DeepSeek"],
+    "stack": ["TypeScript 7", "DeepSeek Harness", "ODD", "Engram", "Node.js"],
     "githubUrl": "https://github.com/Dreamcoder08/dreamcoder-dsh",
     "coverImage": ""
   },

@@ -143,5 +143,31 @@
     ],
     "cardImpact": "Motor de temas por tokens, 22 paquetes Stow y Control Center verificado en CI.",
     "highlightRank": 4
+  },
+  "dreamcoder-dsh": {
+    "eyebrow": "Harness de ingeniería · DeepSeek",
+    "challenge": "Los agentes de codificación suelen mezclar exploración, edición y verificación sin límites claros ni rastro verificable. Hacía falta una capa operativa portable sobre DeepSeek Harness que hiciera cumplir disciplina de ingeniería, permisos por rol y continuidad entre sesiones.",
+    "approach": "Bundle out-of-tree en TypeScript 7 (Node ≥26, pnpm 12) que implementa el protocolo Organic Driven Development (ODD) en 7 pasos, un contrato único (contracts/odd.json), 9 skills operativas, 6 presets de agente con restricción mecánica de escritura (@dreamcoder/dsh-tool-restrict), 6 comandos GUI (/dream-doctor, /dream-status, /dream-presets, /dream-tools, /dream-mode, /dream-changes), ledger de evidencia y memoria persistente con Engram v1.20+.",
+    "outcome": "Perfil de ingeniería verificable de punta a punta con CI bloqueante en main: typecheck estricto, 27 archivos de prueba (piso ≥150 tests), validación de contratos, security-gate P5 y 8 journeys conducidos de benchmark.",
+    "evidence": [
+      "Protocolo ODD en 7 pasos (Authorize → Explore → Resolve → Classify → Track → Implement → Close) validado por odd-gate, odd-tasks y evidence-ledger.",
+      "6 presets (explorer, architect, implementer, tester, reviewer, security) donde @dreamcoder/dsh-tool-restrict bloquea mecánicamente write/edit en roles de solo lectura.",
+      "6 comandos en sesión incluyendo /dream-mode (con bloqueos duros P5 y rutas sensibles) y /dream-changes para diff multi-worktree con guard de superficies disjuntas.",
+      "Integración con Engram v1.20+ (mem_current_project, mem_review, mem_save y reanudación ODD en 4 pasos) y registro vivo de 9 skills en .dsh/skill-registry.md.",
+      "CI en GitHub Actions con acciones fijadas por SHA: 27 archivos de prueba, 6 journeys sin host (de 8 en corpus), 13 chequeos de doctor y compatibilidad DSH 0.2+."
+    ],
+    "signals": [
+      "ODD · 7 pasos",
+      "6 presets · Tool-restrict",
+      "Engram v1.20+ · CI"
+    ],
+    "metrics": [
+      { "label": "Archivos de prueba", "value": "27" },
+      { "label": "Skills ODD", "value": "9" },
+      { "label": "Presets / Comandos", "value": "6 / 6" },
+      { "label": "Bench journeys", "value": "8" }
+    ],
+    "cardImpact": "Capa operativa Gentle-AI sobre DeepSeek Harness con ODD en 7 pasos, presets restringidos y memoria Engram.",
+    "highlightRank": 7
   }
 }

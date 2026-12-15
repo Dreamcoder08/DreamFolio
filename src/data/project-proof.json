@@ -339,12 +339,12 @@
     "dreamcoder-dsh": {
       "repo": "Dreamcoder08/dreamcoder-dsh",
       "repoUrl": "https://github.com/Dreamcoder08/dreamcoder-dsh",
-      "testFiles": 24,
+      "testFiles": 27,
       "ci": {
         "status": "passing",
         "workflow": "CI",
-        "url": "https://github.com/Dreamcoder08/dreamcoder-dsh/actions/runs/45108737451",
-        "date": "2026-11-23"
+        "url": "https://github.com/Dreamcoder08/dreamcoder-dsh/actions/runs/49640966752",
+        "date": "2026-12-15"
       },
       "decisions": []
     },
